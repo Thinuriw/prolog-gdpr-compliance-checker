@@ -1,0 +1,30 @@
+Compliance Checking Expert System – Run Report
+Timestamp: 2025-10-26 20:31:00
+
+Policy: Customer Data Handling Policy v1
+
+== Inputs (Context) ==
+- collects_personal_data: No
+- cross_border_transfer: Yes
+- data_retention_days: 36500
+- has_access_controls: Yes
+- has_breach_plan: Yes
+- has_dpa_with_third_parties: Yes
+- has_dpia: No
+- has_encryption_at_rest: Yes
+- has_parental_consent_mechanism: Yes
+- has_scc: No
+- processes_minors: Yes
+- processes_sensitive: Yes
+- processing_basis: consent
+- uses_third_parties: Yes
+
+== Findings ==
+[R1] MAJOR_FAIL: Processes sensitive data but no DPIA has been conducted.
+[R10] PASS: Access controls are present.
+[R2] MAJOR_FAIL: Cross-border data transfer without appropriate SCCs.
+[R7] MAJOR_FAIL: Data retention of 36500 days exceeds strict limit of 3650 days.
+[R8] WARN: Data retention of 36500 days exceeds recommended maximum of 730 days.
+
+Score: 0/100
+Verdict: Non-Compliant (critical issues)
